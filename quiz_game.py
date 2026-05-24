@@ -16,6 +16,7 @@ if answer_1 != "Paris" and answer_1 != "paris":
     print("\n Wrong answer! The correct answer is Paris.")
 else:
     print("\n Correct! You got the first question right!")
+    score = 1
 
 print("--" * 15)
 print("\n Second question:")
@@ -25,6 +26,7 @@ if answer_2 != "Jupiter" and answer_2 != "jupiter":
     print("\n Wrong answer! The correct answer is Jupiter.")
 else:
     print("\n Correct! You got the second question right!")
+    score += 1
 
 print("--" * 15)
 print("\n Third question:")
@@ -34,6 +36,8 @@ if answer_3 != "William Shakespeare" and answer_3 != "william shakespeare":
     print("\n Wrong answer! The correct answer is William Shakespeare.")
 else:
     print("\n Correct! You got the third question right!")
+    score += 1
 
 print("--" * 15)
-print("\n Thanks for playing the Quiz Game! Goodbye!")
+print(f"\n Thanks for playing the Quiz Game! You scored {str(score)} out of 3.")
+print("Goodbye!")
